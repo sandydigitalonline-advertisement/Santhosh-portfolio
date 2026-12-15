@@ -1,0 +1,273 @@
+<style>
+#sandy,#sandy *{box-sizing:border-box}
+#sandy{
+ --bg:#090b10;--card:#131a25;--white:#f5f7fa;
+ --muted:#a7b1c0;--green:#a3ff5f;
+ background:var(--bg)!important;color:var(--white)!important;
+ font-family:Arial,sans-serif;line-height:1.6;width:100%;
+}
+#sandy .container{width:min(1120px,92%);margin:auto}
+#sandy a{text-decoration:none;color:inherit}
+#sandy h1,#sandy h2,#sandy h3{color:var(--white)!important}
+#sandy p{color:var(--muted)!important}
+#sandy .green{color:var(--green)}
+#sandy nav{background:#0d1119;border-bottom:1px solid #293343}
+#sandy .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:15px}
+#sandy .logo{font-size:22px;font-weight:900}
+#sandy .logo span{color:var(--green)}
+#sandy .navlinks{display:flex;gap:23px;font-size:13px;color:var(--muted)}
+#sandy .navlinks a:hover{color:var(--green)}
+#sandy .hero{padding:95px 0;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+#sandy .label{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:3px}
+#sandy h1{font-size:clamp(48px,7vw,85px);line-height:1;letter-spacing:-4px;margin:22px 0}
+#sandy h1 span{color:var(--green)}
+#sandy .intro{font-size:17px;max-width:650px}
+#sandy .buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+#sandy .btn{padding:13px 22px;border:1px solid #455064;border-radius:30px;font-weight:bold;font-size:13px;display:inline-block}
+#sandy .btn.primary{background:var(--green);color:#10150c;border-color:var(--green)}
+#sandy .hero-card{padding:35px;border:1px solid #344052;border-radius:25px;background:linear-gradient(140deg,#202d3e,#111722)}
+#sandy .avatar{width:75px;height:75px;background:var(--green);color:#111;border-radius:20px;display:grid;place-items:center;font-size:35px;font-weight:900}
+#sandy .hero-card h3{font-size:25px;margin-top:25px}
+#sandy .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+#sandy .tags span{border:1px solid #435064;padding:6px 12px;border-radius:20px;font-size:11px}
+#sandy section{padding:75px 0;background:var(--bg)}
+#sandy .section-label{color:var(--green);font-size:11px;font-weight:bold;letter-spacing:3px}
+#sandy h2{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-2px;margin:12px 0 30px}
+#sandy .grid2,#sandy .skills,#sandy .projects{display:grid;gap:18px}
+#sandy .grid2{grid-template-columns:1fr 1fr}
+#sandy .skills{grid-template-columns:repeat(3,1fr)}
+#sandy .projects{grid-template-columns:repeat(3,1fr)}
+#sandy .box{padding:25px;background:var(--card);border:1px solid #293648;border-radius:18px}
+#sandy .box h3{font-size:18px;margin:0 0 10px}
+#sandy .box p{font-size:13px;margin:0}
+#sandy .number{color:var(--green);font-weight:bold;font-size:12px}
+#sandy .project{padding:0;overflow:hidden}
+#sandy .project-top{height:125px;padding:20px;display:flex;align-items:end;background:linear-gradient(130deg,#31513b,#151c28);color:var(--green);font-size:12px;font-weight:bold;letter-spacing:2px}
+#sandy .project:nth-child(2) .project-top{background:linear-gradient(130deg,#29445e,#151c28)}
+#sandy .project:nth-child(3) .project-top{background:linear-gradient(130deg,#51412e,#151c28)}
+#sandy .project-content{padding:23px}
+#sandy .project-content h3{font-size:21px}
+#sandy .project-content p{font-size:13px}
+#sandy .project-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
+#sandy .project-tags span{font-size:10px;padding:5px 9px;border:1px solid #394658;border-radius:20px;color:#dbe3ec}
+#sandy .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#sandy .step{background:var(--card);padding:22px;border-top:2px solid var(--green);border-radius:0 0 15px 15px}
+#sandy .step b{color:var(--green);font-size:11px}
+#sandy .step h3{font-size:18px;margin:10px 0}
+#sandy .step p{font-size:12px}
+#sandy .contact{padding:40px;background:linear-gradient(130deg,#1b2a1d,#121925);border:1px solid #526b43;border-radius:24px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+#sandy .contact-links{display:grid;gap:12px}
+#sandy .contact-links a{padding:12px;border:1px solid #435064;border-radius:10px;font-size:13px;overflow-wrap:anywhere}
+#sandy footer{padding:25px 0;border-top:1px solid #293343;color:#8490a0;font-size:12px}
+#sandy .notice{font-size:12px;margin-top:20px;border:1px dashed #506b42;padding:14px;border-radius:12px}
+@media(max-width:800px){
+ #sandy .hero{grid-template-columns:1fr;padding:60px 0}
+ #sandy .skills,#sandy .projects{grid-template-columns:1fr 1fr}
+ #sandy .steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ #sandy .nav{align-items:flex-start}
+ #sandy .navlinks{gap:9px;flex-wrap:wrap;font-size:10px}
+ #sandy .grid2,#sandy .skills,#sandy .projects,
+ #sandy .steps,#sandy .contact{grid-template-columns:1fr}
+ #sandy section{padding:50px 0}
+ #sandy h1{letter-spacing:-2px}
+ #sandy .contact{padding:24px}
+}
+</style>
+
+<div id="sandy">
+
+<nav>
+<div class="container nav">
+<a class="logo" href="#sandy-home">SANTHOSH D<span>.</span></a>
+<div class="navlinks">
+<a href="#sandy-about">About</a>
+<a href="#sandy-skills">Skills</a>
+<a href="#sandy-projects">Projects</a>
+<a href="#sandy-contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<header class="container hero" id="sandy-home">
+<div>
+<div class="label">● DIGITAL MARKETING PORTFOLIO</div>
+<h1>Ideas into<br><span>Growth.</span></h1>
+<p class="intro">
+<h1>Strategy into<br><span>Results.</span></h1>
+<p class="intro">
+I'm Santhosh — Digital Marketing Executive specializing in Social Media Management, Meta Ads, Google Ads and Content Strategy. I help businesses build their online presence through creative content and performance-focused campaigns.
+</p>
+<div class="buttons">
+<a class="btn primary" href="#sandy-projects">Explore My Work ↗</a>
+<a class="btn" href="#sandy-contact">Let's Connect</a>
+</div>
+</div>
+
+<div class="hero-card">
+<div class="avatar">Santhosh</div>
+<h3>Social Media Marketing</h3>
+<p>   Meta & Google Ads</p><p>Content • Campaigns • Coordination</p>
+<div class="tags">
+<span>Meta Ads</span>
+<span>SMM</span>
+<span>Content Strategy</span>
+<span>Google Ads</span>
+</div>
+</div>
+</header>
+
+<section id="sandy-about">
+<div class="container">
+<div class="section-label">01 / ABOUT ME</div>
+<h2>Marketing mindset.<br>People-first approach.</h2>
+
+<div class="grid2">
+<div class="box">
+<h3>My Background</h3>
+<p>
+I bring around five years of retail sales and customer-facing
+experience, including CRM, customer relationship management,
+understanding customer needs, target ownership and upselling.
+I'm now building my career in digital marketing through
+practical experience in social media, content and Meta Ads.
+</p>
+</div>
+
+<div class="box">
+<h3>What I Bring</h3>
+<p>
+Client communication, organized follow-ups, content
+coordination, shoot planning and campaign monitoring.
+I enjoy connecting business goals with creative content
+and a consistent digital presence.
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sandy-skills">
+<div class="container">
+<div class="section-label">02 / MY CAPABILITIES</div>
+<h2>What I work on.</h2>
+
+<div class="skills">
+<div class="box"><span class="number">01</span><h3>Social Media Management</h3><p>Content calendars, scheduling, publishing and page management.</p></div>
+<div class="box"><span class="number">02</span><h3>Meta Ads</h3><p>Campaign setup, ad monitoring and audience coordination.</p></div>
+<div class="box"><span class="number">03</span><h3>Content Strategy</h3><p>Reel concepts, hooks, captions, scripts and content ideas.</p></div>
+<div class="box"><span class="number">04</span><h3>Client Handling</h3><p>Requirement collection, updates and client follow-ups.</p></div>
+<div class="box"><span class="number">05</span><h3>Shoot Coordination</h3><p>Planning shoots, products, scripts and schedules.</p></div>
+<div class="box"><span class="number">06</span><h3>Performance Monitoring</h3><p>Reviewing reach, engagement, leads and campaign activity.</p></div>
+</div>
+</div>
+</section>
+
+<section id="sandy-projects">
+<div class="container">
+<div class="section-label">03 / SELECTED WORK</div>
+<h2>Projects & experience.</h2>
+
+<div class="projects">
+
+<div class="box project">
+<div class="project-top">FOOD & WELLNESS</div>
+<img class="project-image" src="https://sandydigital.online/wp-content/uploads/2026/12/Screenshot-2026-12-14-135136.png" alt="Royal Jeevana Project">
+<div class="project-content">
+<h3>La Royal Jeevana</h3>
+<p>
+Supported social media content planning for a ready-to-eat
+food brand, including product reels, shoot coordination,
+scripts and Meta campaign activity.
+</p>
+<div class="project-tags">
+<span>Content Strategy</span><span>Meta Ads</span><span>Shoot Planning</span>
+</div>
+</div>
+</div>
+
+<div class="box project">
+<div class="project-top">ELECTRIC VEGICLE</div>
+<img class="project-image" src="https://sandydigital.online/wp-content/uploads/2026/12/Screenshot-2026-12-14-135219.png" alt="Royal Jeevana Project">
+<div class="project-content">
+<h3>Matter EV</h3>
+<p>
+Worked on social media content ideas and reel planning
+to communicate electric vehicle features and
+encourage showroom test-ride interest.
+</p>
+<div class="project-tags">
+<span>Reel Concepts</span><span>BOOKING TEST RIDE</span>
+</div>
+</div>
+</div>
+
+<div class="box project">
+<div class="project-top">PERSONAL BRAND</div>
+<img class="project-image" src="https://sandydigital.online/wp-content/uploads/2026/12/Screenshot-2026-12-14-170922.png" alt="Royal Jeevana Project">
+<div class="project-content">
+<h3>Sandydigital.online</h3>
+<p>
+Building a freelance digital marketing brand with
+service positioning, website development and
+content around Meta Ads and Google Ads.
+</p>
+<div class="project-tags">
+<span>Brand Building</span><span>Website</span><span>Digital Marketing</span>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="notice">
+Note: Project descriptions represent practical work exposure.
+Add actual campaign screenshots and verified performance
+metrics only when you have permission to share them.
+</div>
+</div>
+</section>
+
+<section id="sandy-approach">
+<div class="container">
+<div class="section-label">04 / WORK PROCESS</div>
+<h2>From  brief  to  results.</h2>
+
+<div class="steps">
+<div class="step"><b>STEP 01</b><h3>Understand</h3><p>Understand the business, audience and objectives.</p></div>
+<div class="step"><b>STEP 02</b><h3>Plan</h3><p>Prepare content ideas, scripts and campaign requirements.</p></div>
+<div class="step"><b>STEP 03</b><h3>Execute</h3><p>Coordinate creatives, publish content and support campaigns.</p></div>
+<div class="step"><b>STEP 04</b><h3>Monitor</h3><p>Review performance metrics and plan improvements.</p></div>
+</div>
+</div>
+</section>
+
+<section id="sandy-contact">
+<div class="container">
+<div class="contact">
+<div>
+<div class="section-label">05 / CONTACT</div>
+<h2>Let's create something impactful.</h2>
+<p>
+Open to Social Media Marketing and Digital Marketing Executive
+and Meta Ads opportunities.
+</p>
+</div>
+
+<div class="contact-links">
+<a href="mailto:Mendosandy1999@gmail.com">✉ YOUR EMAIL ADDRESS</a>
+<a href="www.linkedin.com/in/d-santhosh-00b52a20a">↗ LinkedIn Profile</a>
+<a href="https://www.instagram.com/matterexphub_perumbakkam?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==,https://www.instagram.com/laroyaljeevana?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==">↗ Instagram /</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+© 2026 Santhosh. All Rights Reserved.
+</div>
+</footer>
+
+</div>
